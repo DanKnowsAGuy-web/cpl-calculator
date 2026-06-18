@@ -1099,7 +1099,9 @@ body{font-size:17px;}
   .guarantee-tooltip::after{display:none;}
 }
 /* ── STAGE 0 HERO ── */
-.s0-title{font-family:'Playfair Display',serif;font-weight:800;font-size:clamp(26px,5vw,38px);line-height:1.1;letter-spacing:-0.02em;color:#fff;margin-bottom:10px;}
+.s0-head{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:10px;}
+.s0-logo{height:clamp(44px,9vw,60px);width:auto;flex-shrink:0;}
+.s0-title{font-family:'Playfair Display',serif;font-weight:800;font-size:clamp(26px,5vw,38px);line-height:1.1;letter-spacing:-0.02em;color:#fff;margin:0;}
 .s0-title em{font-style:italic;color:var(--copper-pale);}
 .s0-hook{font-size:clamp(17px,2.4vw,20px);color:rgba(255,255,255,0.78);line-height:1.65;margin-bottom:22px;font-family:'Barlow',sans-serif;}
 .s0-guarantee{display:flex;align-items:flex-start;gap:12px;background:rgba(200,169,110,0.08);border:1px solid rgba(200,169,110,0.28);border-left:3px solid var(--copper);padding:16px 18px;margin-bottom:26px;}
@@ -1166,7 +1168,10 @@ body{font-size:17px;}
 
     <!-- Stage 0: Country selector -->
     <div id="c-s0">
-      <h2 class="s0-title" id="t-s0-title"><em>Slash Your Energy Cost</em></h2>
+      <div class="s0-head">
+        <img class="s0-logo" src="cpl_logo.png" alt="CPL logo" width="350" height="150">
+        <h2 class="s0-title" id="t-s0-title"><em>Slash Your Energy Cost</em></h2>
+      </div>
       <p class="s0-hook" id="t-s0-hook">Most commercial operators are overpaying on their electric bill. Almost none of them know by how much. This tells you.</p>
       <div class="s0-guarantee">
         <span class="s0-guarantee-ico">&#9889;</span>
